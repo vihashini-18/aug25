@@ -10,7 +10,6 @@ The dataset used is **Pima Indians Diabetes Dataset** with the following feature
 
 | Feature                       | Description                                         |
 |--------------------------------|---------------------------------------------------|
-| Pregnancies                   | Number of times pregnant                           |
 | Glucose                       | Plasma glucose concentration                        |
 | BloodPressure                 | Diastolic blood pressure (mm Hg)                   |
 | SkinThickness                 | Triceps skin fold thickness (mm)                   |
@@ -41,7 +40,3 @@ The dataset used is **Pima Indians Diabetes Dataset** with the following feature
 
 ---
 
-## How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/vihashini-18/aug25.git
